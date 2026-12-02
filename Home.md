@@ -2,7 +2,7 @@
 
 **IDS (Infrastructure & Device Status)** es el sistema de monitoreo de disponibilidad de dispositivos de **ideacom**. Un agente ligero instalado en cada equipo se registra solo y envía un latido cada 60 segundos a una API REST en la nube. El servidor detecta desconexiones, apagados y pérdidas de internet, guarda el historial, calcula la disponibilidad y lo muestra en un panel web con dashboard, mapa de red, incidencias y reportes.
 
-> Versión actual: **v1.1.0** (GA, 26/11/2026) · Producción: https://ids.ideacom.mx · Código: [repositorio académico](https://github.com/AL07075185/ideacom-ids)
+> Versión actual: **v1.1.0** (GA, 26/11/2026) · Producción: https://ids.ideacom.mx · Código: [repositorio académico](https://github.com/AL07075185/ideacom-ids) · Video: [demostración en YouTube](https://www.youtube.com/watch?v=T6Isa3ZUkC0)
 
 ![Arquitectura en producción](imagenes/arquitectura-produccion.png)
 
